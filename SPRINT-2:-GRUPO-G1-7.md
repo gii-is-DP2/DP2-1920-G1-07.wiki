@@ -4,7 +4,7 @@
 -El nivel de acabado de nuestra aplicación, en cuanto a las historias de usuario es el siguiente:
 Tareas finalizadas con respectivas pruebas:
 •	1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 17.
-Tareas un no realizadas:
+Tareas aún no realizadas:
 •	9, 14, 18, 19, 20
 Estado actual de desarrollo: 75%
 
