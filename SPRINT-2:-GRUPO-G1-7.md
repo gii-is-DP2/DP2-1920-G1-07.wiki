@@ -1,6 +1,4 @@
-Welcome to the DP2-1920-G1-07 wiki!
 
-SPRINT 2: GRUPO G1-7
 -En cuanto al nivel de acabado en cuanto al entregable al que nos presentamos en este Sprint, es un nivel hasta 8 puntos, pero sin tener la automatización en la ejecución de las pruebas utilizando Travis CI (u otro sistema equivalente), por lo que optaríamos a un 6 como máximo si no cambiásemos eso en los entregables posteriores.
 
 -El nivel de acabado de nuestra aplicación, en cuanto a las historias de usuario es el siguiente:
