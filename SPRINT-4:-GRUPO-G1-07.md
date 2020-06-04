@@ -8,6 +8,7 @@
  
 - Con respecto al análisis retrospectivo del sprint, podemos afirmar de que nos hemos coordinado correctamente, como todos los sprints, y hemos podido avanzar en la mayoría de partes de este sin muchas complicaciones. Eso sí, en las refactorizaciones tuvimos algunos problemas con Sonar, pero fueron resueltos con éxito.
 - Hay buen ambiente de grupo cosa que facilita mucho el trabajo, nos hemos coordinado de manera increíble durante todos los sprints, y es algo de lo que estamos muy satisfechos.
+- Además, es importante destacar que en este Sprint también conseguimos hacer lo que nos faltó en el anterior para llegar al 9, que era el "Desarrollo de pruebas de integración para un servicio externo o utilizado por la aplicación".
 - En cuanto al tiempo invertido durante este sprint individualmente ha sido de:
 * Adrián Roldán Rojo: 13
 * Álvaro Frías Balbuena: 14
